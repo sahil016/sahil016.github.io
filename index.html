@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sahil Diwan — Python &amp; Django Backend Developer</title>
+<meta name="description" content="Sahil Diwan — Python and Django backend developer in Ahmedabad, India. Full-stack web apps, offline RAG pipelines, desktop tools, and Android apps.">
+<meta name="theme-color" content="#f5efe3">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sahil Diwan — Python &amp; Django Backend Developer">
+<meta property="og:description" content="Backend developer building web apps, local AI tools, and desktop utilities.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f5efe3'/%3E%3Ctext x='16' y='22.5' font-family='Georgia,serif' font-size='17' font-style='italic' font-weight='600' fill='%23c33d1c' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="enhance.css">
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="masthead">
+  <div class="masthead-top">
+    <span>Portfolio</span>
+    <span>Ahmedabad, India</span>
+  </div>
+  <h1 class="masthead-name"><span class="word">Sahil</span> <em class="word">Diwan</em></h1>
+  <p class="masthead-tagline"><span class="typed" data-words="Python &amp; Django|offline RAG|desktop tools|Android apps">Python &amp; Django</span> backend developer building web apps, local AI tools, and desktop utilities.</p>
+  <p class="masthead-status"><span class="pulse"></span>Open to remote internships, entry-level backend roles, and freelance work.</p>
+  <nav class="masthead-nav" aria-label="Sections">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section id="about" class="section reveal">
+    <h2>About</h2>
+    <p>I'm a Computer Engineering student at Monark University in Ahmedabad, working toward a B.E. after a Diploma in Computer Engineering. My focus is backend development with Python and Django — the part of a project where data modelling, migrations, and routing decide whether an app holds up under real use.</p>
+    <p>I like building practical software from scratch: full-stack web apps, offline RAG pipelines that run without cloud APIs, C# desktop tools, and Android apps. Outside of code I draw manga and anime art, and I've been experimenting with 2D animation and 3D modelling.</p>
+  </section>
+
+  <section id="projects" class="section reveal">
+    <h2>Projects</h2>
+
+    <div class="projects-list">
+
+      <article class="project reveal">
+        <p class="project-kind">Django · PostgreSQL · HTML/CSS</p>
+        <h3 class="project-title">DevBlog</h3>
+        <p class="project-desc">A full-stack blogging web app built with Django — user authentication, comments, dark mode, and a glassmorphism UI.</p>
+        <p class="project-detail"><em>The tricky part</em> — Database migrations and URL/template routing bugs, then getting a clean production build deployed on Render.</p>
+        <p class="project-links">
+          <a href="https://devblog-app-vhtq.onrender.com/" rel="noopener">Live site ↗</a>
+          <a href="https://github.com/sahil016/django-internship-blog" rel="noopener">Code ↗</a>
+        </p>
+        <!-- NOTE: free Render instance sleeps when idle — first load can take ~60s -->
+      </article>
+
+      <article class="project reveal">
+        <p class="project-kind">LangChain · ChromaDB · Ollama · Streamlit</p>
+        <h3 class="project-title">Offline RAG PDF Q&amp;A Pipeline</h3>
+        <p class="project-desc">A completely offline document Q&amp;A app — ask questions over your PDFs using local LLMs.</p>
+        <p class="project-detail"><em>The tricky part</em> — Wiring LangChain, ChromaDB, Ollama and Streamlit together so chunking, vector search, and answer generation stay fast without any cloud API calls.</p>
+        <p class="project-note">Runs locally · no hosted demo</p>
+        <!-- EDIT: add when public, above the .project-note line:
+        <p class="project-links"><a href="REPO_URL" rel="noopener">Code ↗</a></p>
+        -->
+      </article>
+
+      <article class="project reveal">
+        <p class="project-kind">Python · SQLite</p>
+        <h3 class="project-title">Mia — Local AI Assistant</h3>
+        <p class="project-desc">A local Python AI assistant with persistent conversational memory and mood tracking.</p>
+        <p class="project-detail"><em>The tricky part</em> — Designing the SQLite memory schema (<code>mia_memory.db</code>) so context and mood state survive cleanly across sessions.</p>
+        <p class="project-note">Runs locally · no hosted demo</p>
+        <!-- EDIT: add repo link here when public -->
+      </article>
+
+      <article class="project reveal">
+        <p class="project-kind">C# · .NET · Cryptography</p>
+        <h3 class="project-title">MyNetflixPlayer</h3>
+        <p class="project-desc">A C# Windows desktop media vault with video encryption and automatic thumbnail generation.</p>
+        <p class="project-detail"><em>The tricky part</em> — Writing a custom CryptoEngine to encrypt and decrypt local video while keeping thumbnails and playback responsive.</p>
+        <p class="project-note">Windows desktop app</p>
+        <!-- EDIT: add repo link here when public -->
+      </article>
+
+      <article class="project reveal">
+        <p class="project-kind">Kotlin · Firebase · OSMDroid</p>
+        <h3 class="project-title">Real-Time Location-Sharing App</h3>
+        <p class="project-desc">A custom Android app for live location tracking, built with Kotlin, Firebase Realtime Database, and OpenStreetMap.</p>
+        <p class="project-detail"><em>The tricky part</em> — Syncing live GPS coordinates reliably through Firebase and rendering them smoothly with OSMDroid instead of a paid map API.</p>
+        <p class="project-note">Android app</p>
+        <!-- EDIT: add repo link here when public -->
+      </article>
+
+    </div>
+  </section>
+
+  <section id="skills" class="section reveal">
+    <h2>Skills</h2>
+    <div class="skill-groups">
+      <div class="skill-group reveal">
+        <h3>Backend &amp; data</h3>
+        <p class="chips">Python, Django, PostgreSQL, SQLite, Pandas</p>
+      </div>
+      <div class="skill-group reveal">
+        <h3>AI &amp; local tooling</h3>
+        <p>LangChain, ChromaDB, Streamlit</p>
+      </div>
+      <div class="skill-group reveal">
+        <h3>Frontend</h3>
+        <p>HTML, CSS, JavaScript</p>
+      </div>
+      <div class="skill-group reveal">
+        <h3>Desktop &amp; mobile</h3>
+        <p>C#, Kotlin, C, C++</p>
+      </div>
+      <div class="skill-group reveal">
+        <h3>Tools</h3>
+        <p>Git, Firebase</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section reveal">
+    <h2>Contact</h2>
+    <p class="contact-intro">Open to remote internships, entry-level backend roles, and freelance work. Email is the fastest way to reach me.</p>
+    <ul class="contact-list">
+      <li>
+        <span class="contact-label">Email</span>
+        <a href="mailto:sahildiwan8888@gmail.com">sahildiwan8888@gmail.com</a>
+      </li>
+      <li>
+        <span class="contact-label">GitHub</span>
+        <a href="https://github.com/sahil016" rel="noopener">github.com/sahil016</a>
+      </li>
+      <!-- EDIT: uncomment once you have a LinkedIn URL
+      <li>
+        <span class="contact-label">LinkedIn</span>
+        <a href="https://www.linkedin.com/in/YOUR-HANDLE" rel="noopener">linkedin.com/in/YOUR-HANDLE</a>
+      </li>
+      -->
+    </ul>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>© Sahil Diwan · Hand-coded with HTML &amp; CSS. No build step, no trackers.</p>
+</footer>
+
+<button class="to-top" type="button" aria-label="Back to top"><span aria-hidden="true">*</span></button>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="enhance.js"></script>
+</body>
+</html>
