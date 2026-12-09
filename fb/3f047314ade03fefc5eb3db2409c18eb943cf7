@@ -1,0 +1,26 @@
+README.md
+  h_0c252af99fc368 1-36
+enhance.css
+  h_0c252af99fc368 1-244
+enhance.js
+  h_0c252af99fc368 1-45
+ex.py
+  h_0c252af99fc368 1-75
+hollow.html
+  h_0c252af99fc368 1-329
+index.html
+  h_0c252af99fc368 1-163
+style.css
+  h_0c252af99fc368 1-401
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fb3f047314ade03fefc5eb3db2409c18eb943cf7",
+  "prompts": {},
+  "humans": {
+    "h_0c252af99fc368": {
+      "author": "sahil <sahildiwan8888@gmail.com>"
+    }
+  }
+}
